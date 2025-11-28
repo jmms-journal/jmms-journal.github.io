@@ -1,0 +1,197 @@
+/* 
+--- JMMS Style Sheet --- 
+Palette:
+- Background: #f8f8f8 (Off-white)
+- Text: #333333 (Dark Gray)
+- Primary Accent: #c00000 (Scholarly Red)
+- Muted Accent: #555555 (Medium Gray)
+
+Fonts:
+- Headings: 'Lora', serif
+- Body: 'Lato', sans-serif
+*/
+
+/* --- Global Styles & Resets --- */
+:root {
+    --primary-red: #c00000;
+    --dark-text: #333333;
+    --light-text: #f8f8f8;
+    --background-color: #f8f8f8;
+    --border-color: #dddddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--background-color);
+    color: var(--dark-text);
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--border-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+nav .logo {
+    font-family: 'Lora', serif;
+    font-size: 1.8em;
+    font-weight: 600;
+    color: var(--primary-red);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark-text);
+    font-weight: 700;
+    font-size: 1em;
+    padding-bottom: 5px;
+    transition: color 0.3s, border-color 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+nav ul li a:hover {
+    color: var(--primary-red);
+    border-bottom-color: var(--primary-red);
+}
+
+/* --- Section Styling --- */
+section {
+    padding: 100px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h1, h2, h3 {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.8em;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.2em;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary-red);
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 1.5em;
+    color: #444;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+/* --- Specific Section Styles --- */
+#home {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 140px 0;
+}
+
+#home .mission-statement {
+    font-size: 1.3em;
+    color: #555;
+    max-width: 700px;
+    margin: 20px auto 0 auto;
+}
+
+#issues .issue-placeholder {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--primary-red);
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#issues .issue-placeholder strong {
+    font-size: 1.2em;
+    color: var(--primary-red);
+    display: block;
+    margin-top: 15px;
+}
+
+
+
+/* --- Footer --- */
+footer {
+    background-color: var(--dark-text);
+    color: #a0a0a0;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2em;
+    }
+    h2 {
+        font-size: 1.8em;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    section {
+        padding: 80px 0;
+    }
+
+    #home {
+        padding: 120px 0;
+    }
+}
